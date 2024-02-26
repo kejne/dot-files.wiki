@@ -1,0 +1,1 @@
+Boom! A new page created!
